@@ -52,5 +52,9 @@ graphify-out/
 # Relatorios executivos e temporarios
 relatorio_executivo_*
 *.pdf
+!documentos/apresentacao/*.pdf
+
+# Pacotes ZIP de entrega
+entrega-*.zip
 
 .obsidian/
